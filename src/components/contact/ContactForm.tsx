@@ -61,7 +61,7 @@ export default function ContactForm() {
 
   if (success) {
     return (
-      <Card className="border border-amber-500 bg-amber-500/[0.02] p-8 text-center space-y-6 animate-in fade-in duration-300">
+      <Card className="border border-amber-500/30 bg-[#1f242c] p-8 text-center space-y-6 animate-in fade-in duration-300 shadow-2xl">
         <div className="mx-auto w-12 h-12 rounded-full bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400">
           <CheckCircle2 className="h-6 w-6" />
         </div>
