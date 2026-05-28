@@ -1,0 +1,5 @@
+Deathswap
+
+Built by me.
+
+This is the public download placeholder for the Deathswap plugin package. Replace this file with the final Deathswap .jar when the production plugin binary is ready to publish.

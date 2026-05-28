@@ -1,0 +1,5 @@
+BEDFIGHT
+
+Built by me.
+
+This is the public download placeholder for the BEDFIGHT plugin package. Replace this file with the final BEDFIGHT .jar when the production plugin binary is ready to publish.

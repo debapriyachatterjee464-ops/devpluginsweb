@@ -1,0 +1,5 @@
+VaultSell
+
+Built by me.
+
+This is the public download placeholder for the VaultSell plugin package. Replace this file with the final VaultSell .jar when the production plugin binary is ready to publish.
